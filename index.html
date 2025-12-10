@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Preguntas Frecuentes - IDILSA</title>
+    <style>
+        /* Reseteo de márgenes y paddings */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Aseguramos que el body ocupe toda la pantalla y no se desplace horizontalmente */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            height: 100vh;
+            overflow-x: hidden; /* Deshabilitar desplazamiento horizontal */
+            overflow-y: auto; /* Permitir desplazamiento vertical */
+            animation: fadeIn 1s ease-in-out; /* Animación de entrada de la página */
+        }
+
+        /* Contenedor central */
+        .container {
+            width: 100%;
+            max-width: 600px; /* Limitar el ancho para dispositivos móviles */
+            padding: 15px;
+        }
+
+        /* Estilo del encabezado */
+        header {
+            background-color: #003366;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            border-radius: 5px;
+            animation: slideInDown 1s ease-out;
+        }
+
+        /* Estilo del título principal */
+        h1 {
+            font-size: 1.5rem;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        /* Estilo del contenido principal */
+        section {
+            margin-top: 20px;
+            padding: 20px;
+            background: white;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            animation: fadeInUp 1s ease-out;
+        }
+
+        h2 {
+            color: #003366;
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        /* Estilo de los detalles */
+        details {
+            margin: 10px 0;
+            background: #f9f9f9;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        /* Estilo del resumen de cada pregunta */
+        summary {
+            font-weight: bold;
+            cursor: pointer;
+            transition: color 0.3s ease-in-out;
+        }
+
+        /* Efecto de hover sobre las preguntas */
+        details:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        summary:hover {
+            color: #003366;
+        }
+
+        /* Animaciones personalizadas */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInDown {
+            from {
+                transform: translateY(-100px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        /* Estilo para el botón */
+        .button {
+            display: block;
+            width: 200px;
+            padding: 15px;
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            border-radius: 5px;
+            text-decoration: none;
+            margin: 30px auto;
+            font-size: 1rem;
+            transition: background-color 0.3s ease;
+        }
+
+        /* Efecto de hover en el botón */
+        .button:hover {
+            background-color: #0055cc;
+        }
+
+        /* Responsividad para pantallas más pequeñas */
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 1.3rem; /* Ajuste de tamaño de texto */
+            }
+
+            h2 {
+                font-size: 1rem;
+            }
+
+            details {
+                padding: 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Preguntas Frecuentes</h1>
+        </header>
+        <section>
+            <h2>Resuelve tus dudas sobre IDILSA</h2>
+            <details>
+                <summary>¿Qué es IDILSA?</summary>
+                <p>IDILSA (Ingeniería y Diseño en Lubricación S.A. de C.V.) es una empresa mexicana fundada en 1998, especializada en ofrecer soluciones para sistemas automáticos de lubricación y fabricación de componentes.</p>
+            </details>
+            <details>
+                <summary>¿Qué servicios ofrece IDILSA?</summary>
+                <p>IDILSA cuenta con diversas divisiones que incluyen:</p>
+                <ul>
+                    <li><strong>Comercializadora:</strong> Suministro de equipos y componentes para sistemas de lubricación.</li>
+                    <li><strong>Maquinados:</strong> Servicio de maquinado y diseño de elementos mecánicos, tanto piezas únicas como producción en volumen.</li>
+                    <li><strong>Lubricación y Servicio:</strong> Ingeniería y proyectos especializados en sistemas de lubricación, incluyendo instalación y mantenimiento.</li>
+                </ul>
+            </details>
+            <details>
+                <summary>¿Dónde están ubicados?</summary>
+                <p>IDILSA tiene presencia en:</p>
+                <ul>
+                    <li><strong>Oficinas Generales:</strong> Convento de San Agustín 6, Colonia Jardines de Santa Mónica, Tlalnepantla de Baz, Estado de México, C.P. 54050.</li>
+                    <li><strong>Sucursal Bajío:</strong> Calle Las Rosas No. 3, Fraccionamiento La Joyita, Silao, Guanajuato, C.P. 36135.</li>
+                </ul>
+            </details>
+            <details>
+                <summary>¿Cómo puedo contactar a IDILSA?</summary>
+                <p>Puedes comunicarte con IDILSA a través de:</p>
+                <ul>
+                    <li><strong>Teléfonos:</strong> 55 5114 4840 (Oficinas Generales) y 472 688 1722 (Sucursal Bajío).</li>
+                    <li><strong>Correos Electrónicos:</strong> ventas@idilsa.com y ventasbajio@idilsa.com.</li>
+                </ul>
+            </details>
+            <details>
+                <summary>¿Qué experiencia tiene el personal de IDILSA?</summary>
+                <p>El equipo de IDILSA cuenta con más de 30 años de experiencia en proyectos de sistemas de lubricación, suministro de equipos, componentes y servicios relacionados.</p>
+            </details>
+            <details>
+                <summary>¿Qué tipos de sistemas de lubricación manejan?</summary>
+                <p>IDILSA ofrece una variedad de sistemas de lubricación, incluyendo:</p>
+                <ul>
+                    <li>Sistema de Línea Simple.</li>
+                    <li>Sistema de Aspersión.</li>
+                    <li>Sistema Aire-Aceite.</li>
+                    <li>Sistema por Niebla.</li>
+                </ul>
+            </details>
+
+            <!-- Botón que abre el enlace sin redirigir -->
+            <a href="https://serene-brigadeiros-80cd8a.netlify.app/"
+               class="button" target="_blank">COMENTARIOS</a>
+        </section>
+    </div>
+</body>
+</html>
